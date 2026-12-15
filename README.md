@@ -1,32 +1,42 @@
-## Hi, I'm Guilherme 👋
+# Hi, I'm Guilherme 👋
 
-Site Reliability Engineer/Devops with extensive knowledge in cloud computing, containers and Devops culture. I have experience in the implementation, maintenance, and monitoring of widely used cloud applications, using tools such as:
- - **Kubernetes (EKS,AKS,GKE)**
- - Service meshes with **Istio**
- - App packaging with **Helm and Kustomize**
- - IaC with **Terraform, Pulumi, Ansible, Packer**
- - **AWS** Cloud with some Azure and GCP exposure
- - Gitops with **fluxCD and Argo**
- - Monitoring with **Grafana Stack, Datadog, Cloudwatch**
- - Tracing with **OpenTelemetry and Datadog**
- - Pipelines with **Github Actions and Jenkins**
+### Site Reliability Engineer · Cloud Infrastructure · AI-Assisted Engineering
 
-My go to programming languages for scripting and pipeline development are:
- - **Bash/Shell script**
- - **Python**
+I build reliable cloud infrastructure and automate the work around it. My focus is Kubernetes, platform engineering, observability, and making systems easier to operate.
 
-When writing CLIs: **Golang**
+I’m also exploring how AI coding agents and Model Context Protocol (MCP) integrations can improve engineering workflows—with clear permissions, reproducible validation, and human review.
 
-I own the CKA and CKAD certification, Certified Kubernetes Administrator/Application Developer
+## Infrastructure & Engineering
 
-⚡ Projects that fascinate me:
-  - Kubernetes
-  - Karpenter
-  - FluxCD
-  - Grafana
-  - OpenTelemetry
+- **Cloud:** AWS, with Azure and Google Cloud experience
+- **Containers:** Kubernetes (EKS, AKS, GKE), Helm, Kustomize, Istio
+- **Infrastructure as Code:** Terraform, Pulumi, Ansible, Packer
+- **GitOps:** FluxCD, Argo CD
+- **Observability:** Grafana stack, OpenTelemetry, Datadog, CloudWatch
+- **CI/CD:** GitHub Actions, Jenkins
+- **Languages:** Python and Bash for automation; Go for CLIs
 
-📫 How to reach me: 
-  - Email: lindengui@gmail.com
-  - [LinkedIn](https://www.linkedin.com/in/guilinden/?locale=en_US)
-  - Phone: +55 51 999811099
+## AI-Assisted Workflows
+
+My interests sit where infrastructure engineering meets practical AI tooling:
+
+- Coding agents that help investigate, implement, and validate changes
+- MCP integrations that connect agents to useful engineering context
+- Evidence-backed troubleshooting instead of confident guesses
+- Scoped permissions, reviewable changes, and human approval for consequential actions
+
+The goal isn’t automation for its own sake—it’s less repetitive work, faster feedback, and reliable outcomes.
+
+## Certifications
+
+- Certified Kubernetes Administrator (**CKA**)
+- Certified Kubernetes Application Developer (**CKAD**)
+
+## Projects I Follow
+
+Kubernetes · Karpenter · FluxCD · Grafana · OpenTelemetry · OpenCode
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/guilinden/)
+- [Email](mailto:lindengui@gmail.com)
