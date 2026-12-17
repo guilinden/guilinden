@@ -1,6 +1,6 @@
 # Hi, I'm Guilherme 👋
 
-### Site Reliability Engineer · Cloud Infrastructure · AI-Assisted Engineering
+### Site Reliability Engineer · Cloud Infrastructure · AI Engineering
 
 I build reliable cloud infrastructure and automate the work around it. My focus is Kubernetes, platform engineering, observability, and making systems easier to operate.
 
